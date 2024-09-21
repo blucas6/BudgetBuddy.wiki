@@ -7,6 +7,7 @@
 * [Technology stack](../wiki/arch-tech-stack)
 * [Architecture Diagrams](../wiki/arch-diagrams)
 * [Automation](../wiki/automation)
+* [Solution Overview](../wiki/solution-overview)
 ### Testing
 * [Testing Plans](../wiki/testing-plans)
 * [Testing Results](../wiki/testing-results)
