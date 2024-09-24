@@ -1,4 +1,4 @@
-### Replace this with the project name
+### Budget Buddy
 * [Project Overview](../wiki)
 * [Project Board](../wiki/https://github.com/users/deepshelke/projects/1)
 ### Requirements
