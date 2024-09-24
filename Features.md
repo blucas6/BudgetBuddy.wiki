@@ -1,6 +1,5 @@
 This project compiles credit card transactions from multiple sources and provides an overview of your spending and savings trends. Key features include:
 
-## Features
 - **Categorize Spending**: Automatically categorize transactions to understand where your money goes.
 - **Spending Insights**: Display spending habits on a weekly, monthly, quarterly, and yearly basis.
 - **Savings Analysis**: Visualize saving trends to track progress over time.
