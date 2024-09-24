@@ -2,7 +2,7 @@
 * [Project Overview](../wiki)
 * [Project Board](https://github.com/users/deepshelke/projects/1)
 ### Requirements
-* [Major Features](../wiki/features)
+* [Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
 ### Architecture
 * [Technology stack](../wiki/arch-tech-stack)
