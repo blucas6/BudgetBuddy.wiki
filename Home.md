@@ -4,7 +4,8 @@ A free to use budgeting tool to become financially independent.
 A distributable application that displays personal financial information all in one view.
 ### Project Scope
 Users will be able to view their monthly spending as categories, view income \
-versus savings, and set budgeting goals and projected financial growth.
+versus savings, and set budgeting goals and projected financial growth. \
+The application compile financial data uploaded by users.
 ## Roles
 - Project Lead: Benjamin
 - Project Manager: Jash
