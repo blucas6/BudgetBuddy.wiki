@@ -1,6 +1,6 @@
 ### Budget Buddy
 * [Project Overview](../wiki)
-* [Project Board](https://github.com/users/blucas/projects/Budget Buddy Kanban)
+* [Project Board](https://github.com/users/deepshelke/projects/1)
 ### Requirements
 * [Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
