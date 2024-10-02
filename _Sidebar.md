@@ -1,6 +1,6 @@
 ### Budget Buddy
 * [Project Overview](../wiki)
-* [Project Board]()
+* [Project Board](https://github.com/users/deepshelke/projects/2)
 ### Requirements
 * [Features](../wiki/features)
 * [Prototypes](../wiki/prototypes)
