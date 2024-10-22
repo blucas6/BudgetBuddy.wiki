@@ -12,9 +12,9 @@
 | Application Config Setup | 🟢 | 100% |
 | Upload File on Account Creation | 🟢 | 100% |
 | Identify Account Type from File | 🟢 | 100% |
-| Finish CRUD for DB | 🟡 | 80% |
-| Monthly Pie Chart Widget | 🟡 | 70% |
-| Yearly Bar Graph Widget | 🟡 | 70% |
+| Finish CRUD for DB | 🟡 | 90% |
+| Monthly Pie Chart Widget | 🟡 | 50% |
+| Yearly Bar Graph Widget | 🟡 | 50% |
 
 ## Current Project Status: GREEN
 Most features are being completed in a timely manner, no major hiccups so far. Source is being developed incrementally and loosely coupled so future features can be integrated seamlessly.
@@ -38,7 +38,8 @@ Most features are being completed in a timely manner, no major hiccups so far. S
 
 ## Team activities:
 
-* Working group meeting 10/20/2024 all except Kriza
+* Group meeting 10/20/2024 all except Kriza
+* Group sync up 10/22/2024 all except Joseph
 
 ## Team Project Decisions:
 
