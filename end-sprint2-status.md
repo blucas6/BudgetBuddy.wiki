@@ -1,7 +1,7 @@
 # Project Status Update
 
 ### End of Sprint 2
-### Date:  9/20/2024
+### Date:  10/28/2024
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
