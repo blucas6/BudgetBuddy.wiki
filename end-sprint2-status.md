@@ -12,9 +12,9 @@
 | Application Config Setup | 🟢 | 100% |
 | Upload File on Account Creation | 🟢 | 100% |
 | Identify Account Type from File | 🟢 | 100% |
-| Finish CRUD for DB | 🟡 | 100% |
-| Monthly Pie Chart Widget | 🟡 | 50% |
-| Yearly Bar Graph Widget | 🟡 | 50% |
+| Finish CRUD for DB | 🟢 | 100% |
+| Monthly Pie Chart Widget | 🟢 | 100% |
+| Yearly Bar Graph Widget | 🟡 | 20% |
 | Transaction List Widget | 🟢 | 100% |
 | Make transaction widget sort option | 🟢 | 100% |
 | Transaction widget rows scrollable | 🟢 | 100% |
