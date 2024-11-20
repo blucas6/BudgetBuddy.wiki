@@ -21,8 +21,8 @@
 | Enhanced Transaction Widget | 🟢 | 100% |
 | Implement unit testing | 🟡 | 75% |
 | Database is created on first use | 🟢 | 100% |
-| Load transactions from file | 🟡 | 70% |
-| View transactions by month | 🟡 | 60% |
+| Load transactions from file | 🟢 | 100% |
+| View transactions by month | 🟢 | 100% |
 | Implement unit testing into pipeline | 🔴 | 20% |
 
 ## Current Project Status: AMBER
@@ -33,13 +33,12 @@ The project is progressing well, with key features nearing completion. The team 
 - Finalize bar graph functionality for 20-30-60 percentage visualization
 - Enable users to delete uploaded files for better file management
 - Enhance UI interactivity for improved user experience
-- Achieve full functionality for viewing transactions by month
 - Ensure data visibility in bar graphs and pie charts
 - Give a final polish to all features and workflows
 
 ## Individual Team Member Status:
-* **Ben**: Enhanced widget responsiveness and refined yearly bar graph functionality. Collaborating with Shi to integrate real-time data into graphs.  
-   **This coming week:** Finalize integration and ensure smooth real-time updates.
+* **Ben**: Enhanced widget responsiveness and refined yearly bar graph functionality. Collaborating with Shi to integrate real-time data into graphs. Finished the filtering functionality for all widgets. 
+   **This coming week:** Finalize yearly chart and 20/30/50 chart.
 
 * **Deep**: Enhanced the account bar for better usability—users can now clearly see which bank the data belongs to. Planning to add more functionality to the account bar for improved feature depth.  
    **This coming week:** Add advanced filtering and customization options for the account bar.
