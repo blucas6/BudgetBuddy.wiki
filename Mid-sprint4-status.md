@@ -24,6 +24,7 @@
 | Load transactions from file | 🟢 | 100% |
 | View transactions by month | 🟢 | 100% |
 | Implement unit testing into pipeline | 🔴 | 20% |
+| 20/30/50 Chart | 🔴 | 10% |
 
 ## Current Project Status: AMBER
 The project is progressing well, with key features nearing completion. The team is focused on finalizing feature enhancements and addressing remaining gaps. While significant progress has been made, areas like unit testing, UI interactivity, and data visualization require further refinement. The team is confident about completing these tasks within the sprint timeline, ensuring a polished product for the next review.
