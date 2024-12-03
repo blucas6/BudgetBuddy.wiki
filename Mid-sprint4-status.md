@@ -18,7 +18,7 @@
 | Make transaction widget sort option | 🟢 | 100% |
 | Transaction widget rows scrollable | 🟢 | 100% |
 | Enhanced Transaction Widget | 🟢 | 100% |
-| Implement unit testing | 🟡 | 100% |
+| Implement unit testing | 🟢 | 100% |
 | Database is created on first use | 🟢 | 100% |
 | Load transactions from file | 🟢 | 100% |
 | View transactions by month | 🟢 | 100% |
