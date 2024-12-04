@@ -1,57 +1,80 @@
-# Project Status Update
+# Project Status Update  
 
-### Mid of Sprint 4
-### Date: 11/19/2024
-## Major Project Feature Summary:
+### End of Sprint 4 (Final Sprint)  
+**Date:** 12/03/2024  
 
-**Major Project Feature % Completed to Date**
+## Major Project Feature Summary  
 
-| Feature | Status | Completion Percentage |
-| -- | -- | -- |
-| New Account Button | 🟢 | 100% |
-| Application Config Setup | 🟢 | 100% |
-| Upload File on Account Creation | 🟢 | 100% |
-| Identify Account Type from File | 🟢 | 100% |
-| Finish CRUD for DB | 🟢 | 100% |
-| Monthly Pie Chart Widget | 🟢 | 100% |
-| Transaction List Widget | 🟢 | 100% |
-| Make transaction widget sort option | 🟢 | 100% |
-| Transaction widget rows scrollable | 🟢 | 100% |
-| Enhanced Transaction Widget | 🟢 | 100% |
-| Implement unit testing | 🟢 | 100% |
-| Database is created on first use | 🟢 | 100% |
-| Load transactions from file | 🟢 | 100% |
-| View transactions by month | 🟢 | 100% |
-| Implement unit testing into pipeline | 🟢 | 100% |
-| Account deletion | 🟢 | 100% |
-| Yearly Bar Chart | 🟢 | 100% |
-| Implement tagging | 🟢 | 100% |
-| Profile info widget | 🟢 | 100% |
+| Feature                                  | Status | Completion Percentage |
+|------------------------------------------|--------|------------------------|
+| New Account Button                       | 🟢     | 100%                  |
+| Application Config Setup                 | 🟢     | 100%                  |
+| Upload File on Account Creation          | 🟢     | 100%                  |
+| Identify Account Type from File          | 🟢     | 100%                  |
+| Finish CRUD for DB                       | 🟢     | 100%                  |
+| Monthly Pie Chart Widget                 | 🟢     | 100%                  |
+| Transaction List Widget                  | 🟢     | 100%                  |
+| Make Transaction Widget Sort Option      | 🟢     | 100%                  |
+| Transaction Widget Rows Scrollable       | 🟢     | 100%                  |
+| Enhanced Transaction Widget              | 🟢     | 100%                  |
+| Implement Unit Testing                   | 🟢     | 100%                  |
+| Database Is Created on First Use         | 🟢     | 100%                  |
+| Load Transactions from File              | 🟢     | 100%                  |
+| View Transactions by Month               | 🟢     | 100%                  |
+| Implement Unit Testing into Pipeline     | 🟢     | 100%                  |
+| Implement User Profile Status            | 🟢     | 100%                  |
+| Transaction Widget Displays DB Data      | 🟢     | 100%                  |
+| Widgets Reload on New Data Upload        | 🟢     | 100%                  |
+| Implement Basic Tagging in Transaction Widget | 🟢     | 100%                  |
+| Enhanced Account Bar                     | 🟢     | 100%                  |
+| Capital One Parsing                      | 🟢     | 100%                  |
+| Chase Parsing                            | 🟢     | 100%                  |  
 
-## Current Project Status: GREEN
-The project has been completed with all the key features integrated. Some features such as the credit card rewards tracker and budget goal tracker will have to wait until the next version.
+## Current Project Status: GREEN  
+The project has been successfully completed, with all features implemented and thoroughly tested.  
 
-## Team Goals for the Upcoming Week:
-- Create a release artifact
+## Achievements This Sprint  
+- Unit testing has been implemented and integrated into the CI/CD pipeline.  
+- Successfully combined and merged all branches.  
+- Added functionality to manage account files, including add and delete operations.  
+- Finalized the yearly bar chart and monthly pie chart widgets to reflect database data accurately.  
 
-## Individual Team Member Status:
-* **Ben**: Finished implementing tagging into the transaction widget. Finished the yearly bar chart widget which responds to tagging. Enhanced graphs with animations. Added a profile widget to give a synopsis of the profile.
+## Individual Contributions  
 
-* **Deep**: Finished the account deletion feature.
+**Ben**  
+- Developed callbacks to reload widgets based on user inputs.  
+- Set up parsing formats for Capital One and Chase cards.  
+- Added tagging functionality for transactions.  
+- Integrated all project branches, ensuring a seamless application workflow.  
 
-* **Jash**: Focused on unit testing and progressing with integration into the CI pipeline.  
+**Deep**  
+- Converted transaction tags from strings to icons, enhancing the UI.  
+- Implemented the ability to add and delete account files, with corresponding database updates.  
 
-* **Joseph**: Worked on the final presentation.
+**Joseph**  
+- Enhanced the monthly pie chart with animations.  
+- Finalized the yearly chart widget, ensuring it accurately reflects database data.  
 
-* **Kriza**: Tried to finish unit tests.
+**Jash & Kriza**  
+- Led the implementation of unit testing and its integration into the pipeline.  
+- Transitioned transaction tags to display as icons, improving user experience.  
+- Created functional tests to ensure code quality and stability.  
 
-## Team Activities:
-* Group chat discussion throughout the holiday
+## Team Activities  
 
-## Team Project Decisions:
-* Prioritize completion of testing tasks to ensure robust functionality
-* Work on enhancing UI for better usability and visual appeal
-* Review and update all documentation by the end of the sprint
+- **Meetings Held:**  
+  - 23rd November 2024  
+  - 30th November 2024  
+  - 3rd December 2024  
 
-## Other Comments:
-The team has demonstrated strong collaboration and adaptability in addressing challenges this sprint. Continued focus on testing and UI polish will set the project up for a successful sprint conclusion. The efforts put into making the product user-friendly and feature-rich are commendable, and the team is on track to deliver an impactful outcome.
+## Team Project Decisions  
+
+- Conducted a comprehensive review of the codebase.  
+- Finalized the project presentation to demonstrate features and accomplishments.  
+- Decided that twice-weekly meetings greatly improved collaboration and will recommend this cadence for future projects.  
+
+## Closing Remarks  
+
+This being the final sprint, the team is proud to announce that the project has been completed successfully. All planned features have been implemented, thoroughly tested, and integrated.  
+
+The team worked cohesively to overcome challenges, delivering a polished, user-friendly application. This project demonstrated the importance of teamwork, iterative development, and a shared commitment to excellence. Congratulations to the entire team for their hard work and dedication! 🎉  
