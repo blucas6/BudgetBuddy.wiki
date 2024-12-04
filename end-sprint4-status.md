@@ -53,11 +53,10 @@ The project has been successfully completed, with all features implemented and t
 
 **Joseph**  
 - Enhanced the monthly pie chart with animations.  
-- Finalized the yearly chart widget, ensuring it accurately reflects database data.  
+- Finalized the pie chart widget, ensuring it accurately reflects database data.  
 
 **Jash & Kriza**  
-- Led the implementation of unit testing and its integration into the pipeline.  
-- Transitioned transaction tags to display as icons, improving user experience.  
+- Led the implementation of unit testing and its integration into the pipeline.   
 - Created functional tests to ensure code quality and stability.  
 
 ## Team Activities  
