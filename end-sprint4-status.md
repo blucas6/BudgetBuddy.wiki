@@ -37,7 +37,7 @@ The project has been successfully completed, with all features implemented and t
 - Unit testing has been implemented and integrated into the CI/CD pipeline.  
 - Successfully combined and merged all branches.  
 - Added functionality to manage account files, including add and delete operations.  
-- Finalized the yearly bar chart and monthly pie chart widgets to reflect database data accurately.  
+- Finalized the 20/30/50 chart and monthly pie chart widgets to reflect database data accurately.  
 
 ## Individual Contributions  
 
